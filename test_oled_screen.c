@@ -19,7 +19,7 @@ int main() {
 
     // Effacer et écrire du texte
     ssd1306_clear(&disp);
-    ssd1306_draw_string(&disp, 0, 0, true, "T,12 3!?%");
+    ssd1306_draw_string(&disp, 8, 32, true, "Ragebait Successful");
     ssd1306_show(&disp);
 
     while (1) {
